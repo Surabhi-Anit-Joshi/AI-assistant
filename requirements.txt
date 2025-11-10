@@ -1,0 +1,9 @@
+langchain==0.0.284
+openai==0.28.0
+streamlit==1.26.0
+python-dotenv==1.0.0
+chromadb==0.4.7
+beautifulsoup4==4.12.2
+requests==2.31.0
+PyPDF2==3.0.1
+pinecone==2.2.1
